@@ -1,0 +1,480 @@
+//git ak software hain..//or hithub ushh sofware ko online host karneke liye ak service hain.
+
+
+//git - software hain
+
+//github - online  host karneka  ak services hain.
+//online services change hota hain.
+
+// lekin core software git.. ohh kabhi change nahi hota .
+//****************************************************************
+
+//what is git??
+//git hame alllow karta hain ke hum log softwae ki kishi bhi point mein jha sakta hian.
+
+//code ko agar update karna cha raha huin, delete karna cha raha huin, checkpoint lagana cha raha huin esob kam karta hain git.
+
+//git have some termonologi .. version control system(vcs)...
+//vcs - create the chekpoint and track our files..
+
+
+//****************************************
+
+//terminology
+// foldar - directory - repo all are same..
+
+//*****************************************************
+
+//we can check the git version using this command .. git --version..
+
+//repository.
+
+//foldars ki name hain ..
+//*******************************************8
+
+//foldar ki status dekhne ke liye .hum ehh command used kar sakta hain.. 
+git status.
+
+//********************************************
+
+//kaise git ke ak folder ko track kar sakta hain?
+
+//*********************************************************
+//eha one folder kko track karenge lekin or three folder ko nahi track karenge.
+
+
+
+//*******************************************************8
+//git mein jab ap kishi chis ka track karte hain to .git apka bhi jankari rakhti hain ke ..ap kon hain .apka email ,apka  username.
+//ki jab ehh information ap kahi online mein push karte hoin oha per ehh sari information bhi save ho jaay e.
+
+
+//**************************************************
+//so git proved us two file 
+1. directory level 
+2. global level.
+
+//**************************************************8
+///how create a repository..
+
+
+
+//***********************************************************
+//sabshe pehale ak cammond chalaoo .git status.
+// git have a hidden folder .git ..if your git already have an repo ..then another time ewe create the same repo .then the hidden file gor a ovverwrite. the hidden folder work same as a database.. then their create 1% data loss chance.
+
+
+//thats why first we check that the git already have any repo or not ,,what is the git status right now..
+
+
+
+// then we used the command ---- git init..
+//then Initialized empty Git repository in hota hain..
+
+//edhar tracking suru ho chuka hain.
+
+
+//*****************************************************************
+
+
+// hidden folder ko dekhne ke liye just run a command cd folder name 
+//then lossthen ls -lagana//now u can see your hidden folder..
+//cd hiddendolder .. u can insert also in your hiddenn folder by suing this command.
+
+
+//*********************************************************************************
+//just open your vs code setting and write excludes then u saw your hidden file nad then just cut the hidden file ,and you got/ saw your hidden files in your follder.
+
+
+
+//********************************************************************
+// init ho chuka hain ab git add <file> <file2>  karna hain ehh kar neke bad repo ak staging area mein pohoj jati hain.
+
+// git add . staging area mein pochoch geya .
+
+//***********************************************************
+
+//how to commit it?
+
+//command - git commit -m
+
+//abhi tak commit ho chuka hain ..
+// abhi hum dekhne cha raha hain keya keya commit huya hain .
+// using this command git log
+
+//******************************************************************8
+//difference between git log and git logs ..
+//git logs name per kuch  hota nnahi hain.
+//lekin git log command per bohot kuvch  haota hain.
+
+//************************************************************
+
+// --oneline ehh karke short mein sab kuch dekhati hain.
+
+
+//**************************************************************8
+//atomic commit.
+// ak unit of work huya hoin ..ak commit mein.
+//jaishe hi kuch kam ho jaye ushe commit kar do ..
+
+//****************************************************************
+//message keya tone keya hota hain..
+//git recomend karta haiiin .. present tense impperative user karta hain..
+// git ko bolo keya karna chati hoin.
+
+
+//**************************************************************
+//git mein jho defult code editor hota hain... ohh hain.	Vim..
+
+
+//************************************************
+//git ignore .
+
+//********************************************************8
+// file track hi nahi hoga ..tracking se hi bahar ho  jayega ..
+
+// ab ish mein jho fiile hoga ohh kabhi track nahi hogi..
+
+
+//jaishe gitignore hota hain ..evanntually suppose main folder  ke andar ak folder create kar ahin jish mein fillhal abhi koi data nahi hain .lekin bad mein data eyega .or ohh dolder ke andar or ak new file add kar diya hain jish ka name hain gitkeep(empty file ko git track  anahi karta ).
+
+
+
+//**************************************************
+//git behind the sence
+
+//porsaling command and dradening command.
+
+
+// git andar create hota hain hash ..
+//hash ke andar hota hain .
+parent info 
+and another info
+
+
+// then another hash also create hota hain .
+
+//orr hash depend karta hain purana hash ke upor.
+//ishke andar bhi hota hain 
+parent info 
+info also .
+
+// git almost a data table hain its means data base like jish mein.key value pair mil jata hain hash table ke tara.
+
+//git ke infra structure based on objects.
+
+//**************************************************************
+The three musketeers of git are:
+
+Commit Object(all commit are //objects .reference deta hain tree object ko)
+
+Tree Object(change karke piche giye to tree ka ohh reference ddena padta hain ..ehh reference deta hain blob kko)
+
+Blob Object(actually mein file hain ..actually mein jho code hhain save karna chata huin)
+
+
+//***************************************************
+Commit Object
+Each commit in the project is stored in .git folder in the form of a commit object. A commit object contains the following information:
+
+
+//******************************************************
+Tree Object
+Parent Commit Object
+Author
+Committer
+Commit Message
+//eha she tree object ka information nikal sakta hoin.
+
+
+Tree Object
+Tree Object is a container for all the files and folders in the project. It contains the following information:
+
+File Mode
+File Name
+File Hash
+Parent Tree Object
+Everything is stored as key-value pairs in the tree object. The key is the file name and the value is the file hash.
+///ish ke throuh bloob object mein jha sakta huin.
+
+
+
+//commit tree =>
+tree blob =>
+bloob
+
+
+//**************************************************
+//git add 
+//git commit -m // esobb hain porshelin command.
+
+//ak hain gradening command jaha har  ak chis manually karta huin...
+//ohh hard hota hain.
+// get ke andar internal keya hota hain.
+
+
+
+
+// ak file crreate karneke liye just write a command touch file name .txt.
+
+
+
+
+
+//****************************************************
+//branch in git...
+
+// what is branches..
+
+//aki time pe bohot sare kam kar sakkta hain.
+
+// head ak pointer hota hain jho current branch ko point karta hain..
+
+//git.branch.
+// head search karneke liye .
+
+//git branch bug-fix
+//head folder ke andar master ke sath bug fix bhi ahh jaye ga.
+
+
+//agar ap branch ke sath koi name bhi likhh do to ..ohh  bhi neya brach ban jata hain,.
+
+// another one command git switch bug-fix
+// ab header master mein hain , ab bug- fix main hain abhi.
+
+
+
+//git log karke dekh liya ..
+//ab firse hearder change karna hain 
+//its means switch to master,.
+
+//comand for switch is ...git switch master.
+
+.// jbahi branch chnage huye hamne jho fix .txt file create kara tha ohh delete ho geya .
+// koi bhi branch main branch ko conflict nahi karti.
+
+
+//ak command asa hi hota hain jo sidha hi switch kara deta hain.
+//git switch -c dark-mode
+
+
+// abhi head dark mode main point kar raha hain..
+
+//or ak command hota hain 
+//git checkout orange-mode
+
+// orange mode exist nahi karta hain..
+// agar koi branch checkout karna hain to pehelesa ohh branch create rahana chaihe..
+
+
+// create a orange-mode branch.
+//then check it.
+//ab header orange mode per hain abhi checkout bhi hoga .
+
+//****************************************************
+
+
+noe merging branch pe...
+
+//wwe can used to many tools in git 
+//one of the main and important is git graph .
+
+//git graph .ishke through bohot sare visual prospective dekh jati hain .kish ttarase chije chal rahi hain , ap abhi kaha hoin.kinta branch exist karti hain ,abhi kintne mein kam ho raha hain.
+
+
+
+//*********************************************************************************
+// jab hum log bug-fix ko header kar rah ahin tab ohh fix .txt file exist kar raha hain lekin jab master mein switch kar raha hain tab ,ohh file vanish ho ja raha hain.
+//its means fix ka file fix mein hi rheta hain .lekin kabhi na kabhi to master main bhi ana padega .to master mein leker anaka ak command hain .
+
+
+//***************************************************
+//gir merge bug-fix.
+
+//ab fixes wali file main branch mein bhi a geya hain.
+
+//take a conflict wal senarioo
+
+
+
+//************************************************
+//git merge --abort kar sakta hain.
+
+//******************************************
+
+//Rename a branch
+You can rename a branch using the following command:
+
+
+//******************************************************
+Terminal window
+git branch -m <old-branch-name> <new-branch-name>
+
+
+//****************************************************
+Delete a branch
+You can delete a branch using the following command:
+
+
+//*************************************************
+Terminal window
+git branch -d <branch-name>
+
+
+//*****************************************************
+Checkout a branch
+You can checkout a branch using the following command:
+
+
+//********************************************************
+Terminal window
+git checkout <branch-name>
+
+//************************************************************
+
+Checkout a branch means that you are going to work on that branch. You can checkout any branch you want.
+
+List all branches
+You can list all branches using the following command:
+
+Terminal window
+git branch
+
+
+//******************************************************
+//Git diff, stash and tag
+
+//here we discuss about this all topics.
+
+//diff -differenece karneke liye used karta hain.
+
+//stash its work like a temporary memory.temporary location.
+
+//tags.sticky note .jaishe commit karta hain ush commit ke sath ak alag note add karke commit karna padta hain.
+
+
+
+//*******************************
+Rebase in git
+Git rebase is a powerful Git feature used to change the base of a branch. It effectively allows you to move a branch to a new starting point, usually a different commit, by “replaying” the commits from the original base onto the new base. This can be useful for keeping a cleaner, linear project history.
+
+//hamare pass ak commit messesge ki box hain .jaha bohot sare commit hain.
+//now try to brachout and ushke upor kam karna padega.
+
+//hamne jho kamkiya tha .ohh master branch ka base she kiya tha .
+//lekin or koi master branch mein ohh jyada push kar diya.
+
+//pura changing to master branch ki base se chaiye ..but eha bina matlab ki or bhi ak commit ho geya.
+
+////ishh tarha ki situation mein ..main mera base jaha she suru kiya tha ohh change karke neya base se start kar diya .
+//ish ko hi rebase bolta hain..
+
+//jab hum log merge karte hain to unnessesary comments ati hain ish liya pura hi rebase karna achha hota hain.
+
+// mergine mein jaishe conflict control hota hain .oshehi rebase mein conflict control hota hain.
+
+//master ke upor nahi rebase karna hain..
+
+//just command git rebase master ..
+//u got the message that rebase successfully.
+
+//agar ap main brach se kuch loge to rebase hi karoge..
+
+//just main branch pe mat kar e..
+//rebase ka main kam hain ki re structure karna ..jho base hamare pass tha ushko rebase - or restructure karna..
+
+//****************************************************************
+
+// git reflog...
+
+
+//git reflog ak command hainn full detail de dega kab keya exact kari thi..
+
+
+//recover lost momment and changes..
+
+
+// agar piche jake koi kuch thik karna hain to write a command .
+
+//git reset --hard <commit-hash>
+
+
+//
+
+
+//**********************************************
+//push to gitthub.
+
+//what is github
+//Github is a web-based Git repository hosting service.
+
+//hamara jho repo hain ushko save rakhta hain github..
+
+
+
+//*******************************************************************
+//create a ssh key 
+//how create a ssh key
+//Lenovo@Debanjan MINGW64 ~
+$ ssh-keygen -t ed25519 -C "apna email"..
+
+
+// agar branch ko rename karna hain to just writ the command .git branch -M main.
+
+//git remote --v // ehh bolta hain ki kinta upload hain or kinta download hain.
+//agar koi result nahi aya to koi bhi connection nahi tha.
+
+
+//for create a connection //jsut write  a command //git remote add origin https://github.com/Debanjan-Projects/git.Deb.git.
+
+//origin  https://github.com/Debanjan-Projects/git.Deb.git (fetch)
+origin  https://github.com/Debanjan-Projects/git.Deb.git (push)
+
+//ab ehh fetch bhi eha she karega or push bhi ehashe karega..
+
+//ho sakta hain ke ap veje kahi or code //or fetch karna hain koi or repo se .
+tab hum chnages kar sakta hain..
+
+
+
+//**************************************
+//cofigue ke andar sab hain ki kaise kaha se sab kuch ata hai n or jata hain.
+[core]
+	repositoryformatversion = 0
+	filemode = false
+	bare = false
+	logallrefupdates = true
+	symlinks = false
+	ignorecase = true
+[remote "origin"]
+	url = https://github.com/Debanjan-Projects/git.Deb.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
+
+
+    //pahela hum git push origin main ehh used karta hain then ..
+    //orihgin matlab remote url jho apne ushka name diya hain or main matlab meri brach ishh branch per remote originn push karna chata huin.
+
+
+    //git push -u origin main ehh used karte hain..
+
+
+
+    //upstream branch hota hain.. ak linkage hota hain  .. jab main ishh branch mein kuchh push karo ohh apne ap ushh origin mein chala jaye ,.
+
+
+    //upstream set ho chuka hain.by using git push -u origin main this command.
+
+    //
+
+
+
+
+///Open source contribution
+
+
+
+//if u wnat u can directly go and check the mdn about git and github ...
+
+
+
+
